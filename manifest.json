@@ -9,7 +9,7 @@
     "mods"
   ],
   "resourcePacks": [
-    "cobblerpg-pack (13).zip"
+    "cobblerpg-pack.zip"
   ],
   "files": [
     {
@@ -103,10 +103,10 @@
       "sha1": "67d940d63fe6e911e2e925b0252da2c8ef81cc78"
     },
     {
-      "path": "resourcepacks/cobblerpg-pack (13).zip",
-      "url": "https://raw.githubusercontent.com/millauw-off/pokeslap/main/files/resourcepacks/cobblerpg-pack%20(13).zip",
-      "size": 7400058,
-      "sha1": "820e1bcda718ad93fbc16d1955694f9a70569472"
+      "path": "resourcepacks/cobblerpg-pack.zip",
+      "url": "https://raw.githubusercontent.com/millauw-off/pokeslap/main/files/resourcepacks/cobblerpg-pack.zip",
+      "size": 7481240,
+      "sha1": "157dd2e89949dfc3c7238b3282722ab6d03a226f"
     },
     {
       "path": "mods/Cobblemon-fabric-1.8.4.jar",
