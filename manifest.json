@@ -91,6 +91,12 @@
       "sha1": "ee432675e11f4ec00cd5deda0c9c347b1d25a555"
     },
     {
+      "path": "mods/pokeslap-ui-0.1.0.jar",
+      "url": "https://raw.githubusercontent.com/millauw-off/pokeslap/main/files/mods/pokeslap-ui-0.1.0.jar",
+      "size": 25834,
+      "sha1": "5e80084320ab03520bccbf609431d8d013dfb176"
+    },
+    {
       "path": "mods/uilib-9.0.0-fabric.jar",
       "url": "https://raw.githubusercontent.com/millauw-off/pokeslap/main/files/mods/uilib-9.0.0-fabric.jar",
       "size": 248791,
